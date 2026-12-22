@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>WODLITH — Área de Treino</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<!-- ══ APP SHELL ══════════════════════════════════════════ -->
+<div id="app">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+        <a href="/" class="topbar-back">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+        </a>
+        <span class="topbar-logo">WODLITH</span>
+        <button class="topbar-unit" id="unitToggle" title="Alternar kg/lb">kg</button>
+    </header>
+
+    <!-- BOTTOM NAV -->
+    <nav class="bottom-nav">
+        <button class="nav-btn active" data-screen="home">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Início</span>
+        </button>
+        <button class="nav-btn" data-screen="train">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            <span>Treinar</span>
+        </button>
+        <button class="nav-btn" data-screen="wod">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>WOD</span>
+        </button>
+        <button class="nav-btn" data-screen="lpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4v6a6 6 0 0012 0V4"/><line x1="2" y1="20" x2="22" y2="20"/></svg>
+            <span>LPO</span>
+        </button>
+        <button class="nav-btn" data-screen="records">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+            <span>Records</span>
+        </button>
+    </nav>
+
+    <!-- SCREENS -->
+    <main class="screens">
+
+        <!-- ══ HOME ══════════════════════════════════════ -->
+        <section class="screen active" id="screen-home">
+            <div class="screen-scroll">
+                <div class="home-header">
+                    <div>
+                        <p class="home-greeting">Bom treino 👊</p>
+                        <h1 class="home-name">Michel Brito</h1>
+                    </div>
+                    <div class="home-streak">
+                        <span class="streak-fire">🔥</span>
+                        <span class="streak-num" id="homeStreak">0</span>
+                        <span class="streak-label">dias</span>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="stat-row">
+                    <div class="stat-card">
+                        <span class="stat-num" id="statTotalWorkouts">0</span>
+                        <span class="stat-label">Treinos</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num" id="statWeekWorkouts">0</span>
+                        <span class="stat-label">Esta semana</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num" id="statTotalPRs">0</span>
+                        <span class="stat-label">PRs</span>
+                    </div>
+                </div>
+
+                <!-- Quick actions -->
+                <h2 class="section-heading">Começar agora</h2>
+                <div class="quick-actions">
+                    <button class="quick-btn quick-bb" onclick="App.startQuickWorkout('bodybuilding')">
+                        <span class="quick-icon">🏋</span>
+                        <span class="quick-label">Musculação</span>
+                        <span class="quick-sub">Sets · Reps · Peso</span>
+                    </button>
+                    <button class="quick-btn quick-cf" onclick="App.goToWod()">
+                        <span class="quick-icon">🔥</span>
+                        <span class="quick-label">CrossFit / WOD</span>
+                        <span class="quick-sub">AMRAP · EMOM · For Time</span>
+                    </button>
+                    <button class="quick-btn quick-lpo" onclick="App.goToLpo()">
+                        <span class="quick-icon">🏅</span>
+                        <span class="quick-label">LPO</span>
+                        <span class="quick-sub">Arranco · Arremesso</span>
+                    </button>
+                </div>
+
+                <!-- Calculadora 1RM rápida -->
+                <h2 class="section-heading">Calculadora 1RM</h2>
+                <div class="card">
+                    <div class="calc-row">
+                        <div class="form-group">
+                            <label>Peso</label>
+                            <input type="number" id="calc1rmWeight" placeholder="80" inputmode="decimal">
+                        </div>
+                        <div class="form-group">
+                            <label>Reps</label>
+                            <input type="number" id="calc1rmReps" placeholder="5" inputmode="numeric">
+                        </div>
+                        <button class="btn-lime btn-sm" onclick="App.calc1RM()">Calcular</button>
+                    </div>
+                    <div class="pct-grid" id="calc1rmResult" style="display:none"></div>
+                </div>
+
+                <!-- Histórico recente -->
+                <h2 class="section-heading">Histórico recente</h2>
+                <div id="homeHistory">
+                    <p class="empty-state">Nenhum treino registrado ainda.<br>Comece pelo botão acima! 💪</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══ TREINO MUSCULAÇÃO ══════════════════════════ -->
+        <section class="screen" id="screen-train">
+            <div class="screen-scroll">
+
+                <!-- Estado: sem sessão ativa -->
+                <div id="trainIdle">
+                    <h2 class="screen-title">Musculação</h2>
+
+                    <!-- Rotinas salvas -->
+                    <div class="toolbar">
+                        <h3 class="section-heading">Minhas rotinas</h3>
+                        <button class="btn-lime btn-sm" onclick="App.showCreateRoutine()">+ Nova rotina</button>
+                    </div>
+                    <div id="routineList">
+                        <p class="empty-state">Nenhuma rotina criada.<br>Crie uma rotina ou inicie um treino livre.</p>
+                    </div>
+                    <button class="btn-secondary btn-full" style="margin-top:16px" onclick="App.startQuickWorkout('bodybuilding')">
+                        Treino Livre (sem rotina)
+                    </button>
+                </div>
+
+                <!-- Estado: sessão ativa -->
+                <div id="trainActive" style="display:none">
+                    <div class="session-header">
+                        <div>
+                            <div class="session-name" id="activeSessionName">Treino</div>
+                            <div class="session-elapsed" id="sessionElapsed">00:00</div>
+                        </div>
+                        <div class="session-actions">
+                            <button class="btn-danger btn-sm" onclick="App.discardWorkout()">Descartar</button>
+                            <button class="btn-lime btn-sm" onclick="App.finishWorkout()">Finalizar</button>
+                        </div>
+                    </div>
+
+                    <!-- Lista de exercícios da sessão -->
+                    <div id="activeExercises"></div>
+
+                    <button class="btn-secondary btn-full" style="margin-top:16px" onclick="App.showExercisePicker()">
+                        + Adicionar exercício
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══ WOD / CROSSFIT ══════════════════════════════ -->
+        <section class="screen" id="screen-wod">
+            <div class="screen-scroll">
+                <h2 class="screen-title">CrossFit / WOD</h2>
+
+                <!-- Builder -->
+                <div id="wodBuilder">
+                    <div class="card" style="margin-bottom:16px">
+                        <div class="form-group">
+                            <label>Nome do WOD (opcional)</label>
+                            <input type="text" id="wodName" placeholder="Ex: Fran, Murph, WOD do dia...">
+                        </div>
+                        <div class="form-group">
+                            <label>Formato</label>
+                            <div class="pill-selector" id="wodTypeSelector">
+                                <button class="pill active" data-val="amrap">AMRAP</button>
+                                <button class="pill" data-val="emom">EMOM</button>
+                                <button class="pill" data-val="for_time">For Time</button>
+                                <button class="pill" data-val="tabata">Tabata</button>
+                                <button class="pill" data-val="chipper">Chipper</button>
+                            </div>
+                        </div>
+                        <div class="form-row" id="wodTimingRow">
+                            <div class="form-group" id="wodCapGroup">
+                                <label id="wodCapLabel">Tempo (min)</label>
+                                <input type="number" id="wodTimeCap" placeholder="20" inputmode="numeric">
+                            </div>
+                            <div class="form-group" id="wodRoundsGroup" style="display:none">
+                                <label>Rounds</label>
+                                <input type="number" id="wodRounds" placeholder="5" inputmode="numeric">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Nível</label>
+                            <div class="pill-selector" id="wodLevelSelector">
+                                <button class="pill active" data-val="rx">RX</button>
+                                <button class="pill" data-val="scaled">Scaled</button>
+                                <button class="pill" data-val="beginner">Iniciante</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="toolbar">
+                        <h3 class="section-heading">Movimentos</h3>
+                        <button class="btn-lime btn-sm" onclick="App.addWodMovement()">+ Adicionar</button>
+                    </div>
+                    <div id="wodMovements">
+                        <p class="empty-state" id="wodMovementsEmpty">Adicione os movimentos do WOD.</p>
+                    </div>
+
+                    <button class="btn-lime btn-full" style="margin-top:20px" onclick="App.startWod()">
+                        INICIAR WOD
+                    </button>
+                </div>
+
+                <!-- Execução do WOD -->
+                <div id="wodExecution" style="display:none">
+                    <div class="wod-exec-header">
+                        <div class="wod-exec-name" id="wodExecName">WOD</div>
+                        <div class="wod-exec-type-badge" id="wodExecType">AMRAP</div>
+                    </div>
+                    <div class="timer-display" id="wodTimer">
+                        <span class="timer-num" id="wodTimerNum">20:00</span>
+                        <span class="timer-label" id="wodTimerLabel">Tempo restante</span>
+                    </div>
+                    <div class="timer-controls">
+                        <button class="btn-secondary btn-sm" onclick="App.resetWodTimer()">Reset</button>
+                        <button class="btn-lime" id="wodTimerToggle" onclick="App.toggleWodTimer()">▶ Iniciar</button>
+                        <button class="btn-danger btn-sm" onclick="App.finishWod()">Finalizar</button>
+                    </div>
+                    <div id="wodExecMovements" style="margin-top:24px"></div>
+                </div>
+
+                <!-- Resultado -->
+                <div id="wodResult" style="display:none">
+                    <h3 class="section-heading">Registrar resultado</h3>
+                    <div class="card">
+                        <div id="wodResultFields"></div>
+                        <div class="form-group">
+                            <label>Notas (opcional)</label>
+                            <textarea id="wodResultNotes" placeholder="Como foi o treino?"></textarea>
+                        </div>
+                        <button class="btn-lime btn-full" onclick="App.saveWodResult()">SALVAR RESULTADO</button>
+                    </div>
+                </div>
+
+                <!-- Histórico WOD -->
+                <div style="margin-top:32px">
+                    <div class="toolbar">
+                        <h3 class="section-heading">Histórico de WODs</h3>
+                        <button class="btn-secondary btn-sm" onclick="App.showWodBuilder()">+ Novo</button>
+                    </div>
+                    <div id="wodHistory">
+                        <p class="empty-state">Nenhum WOD registrado ainda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══ LPO ══════════════════════════════════════════ -->
+        <section class="screen" id="screen-lpo">
+            <div class="screen-scroll">
+                <h2 class="screen-title">Levantamento de Peso Olímpico</h2>
+
+                <!-- Records atuais -->
+                <h3 class="section-heading">Seus records (PRs)</h3>
+                <div class="lpo-pr-grid" id="lpoPrGrid">
+                    <!-- injetado por JS -->
+                </div>
+
+                <!-- Nova sessão -->
+                <div class="toolbar" style="margin-top:24px">
+                    <h3 class="section-heading">Sessão atual</h3>
+                    <button class="btn-lime btn-sm" onclick="App.addLpoAttempt()">+ Tentativa</button>
+                </div>
+
+                <div class="card" id="lpoSessionCard">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Movimento</label>
+                            <select id="lpoMovementSelect">
+                                <option value="snatch">Arranco (Snatch)</option>
+                                <option value="power_snatch">Power Snatch</option>
+                                <option value="hang_snatch">Hang Snatch</option>
+                                <option value="clean">Clean</option>
+                                <option value="power_clean">Power Clean</option>
+                                <option value="hang_clean">Hang Clean</option>
+                                <option value="jerk">Jerk</option>
+                                <option value="split_jerk">Split Jerk</option>
+                                <option value="clean_and_jerk">Clean & Jerk</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Peso (kg)</label>
+                            <input type="number" id="lpoWeight" placeholder="60" inputmode="decimal" step="0.5">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>RPE (1-10)</label>
+                            <input type="number" id="lpoRpe" placeholder="8" min="1" max="10" inputmode="numeric">
+                        </div>
+                        <div class="form-group">
+                            <label>Notas</label>
+                            <input type="text" id="lpoNotes" placeholder="Barra à frente...">
+                        </div>
+                    </div>
+                    <div class="attempt-buttons">
+                        <button class="btn-success btn-full" onclick="App.logLpoAttempt(true)">✓ SUCESSO</button>
+                        <button class="btn-danger btn-full" onclick="App.logLpoAttempt(false)">✗ FALHA</button>
+                    </div>
+                </div>
+
+                <!-- Calculadora % -->
+                <h3 class="section-heading" style="margin-top:24px">Calculadora de Percentuais</h3>
+                <div class="card">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Movimento</label>
+                            <select id="pctMovement">
+                                <option value="snatch">Arranco</option>
+                                <option value="clean_and_jerk">Clean & Jerk</option>
+                                <option value="clean">Clean</option>
+                                <option value="jerk">Jerk</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>1RM (kg)</label>
+                            <input type="number" id="pct1rm" placeholder="80" inputmode="decimal">
+                        </div>
+                        <button class="btn-violet btn-sm" onclick="App.calcLpoPct()">Calcular</button>
+                    </div>
+                    <div class="pct-grid" id="lpoPctResult" style="display:none"></div>
+                </div>
+
+                <!-- Tentativas da sessão atual -->
+                <h3 class="section-heading" style="margin-top:24px">Tentativas desta sessão</h3>
+                <div id="lpoSessionAttempts">
+                    <p class="empty-state">Nenhuma tentativa ainda. Registre acima.</p>
+                </div>
+
+                <div class="toolbar" style="margin-top:16px">
+                    <span></span>
+                    <button class="btn-lime btn-sm" id="saveLpoSessionBtn" onclick="App.saveLpoSession()" style="display:none">
+                        💾 Salvar sessão
+                    </button>
+                </div>
+
+                <!-- Histórico LPO -->
+                <h3 class="section-heading" style="margin-top:32px">Histórico</h3>
+                <div id="lpoHistory">
+                    <p class="empty-state">Nenhuma sessão LPO registrada ainda.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══ RECORDS / PROGRESSO ════════════════════════ -->
+        <section class="screen" id="screen-records">
+            <div class="screen-scroll">
+                <h2 class="screen-title">Records Pessoais</h2>
+
+                <!-- Tabs -->
+                <div class="tab-row" id="recordsTabs">
+                    <button class="tab-btn active" data-tab="all">Todos</button>
+                    <button class="tab-btn" data-tab="bb">Musculação</button>
+                    <button class="tab-btn" data-tab="lpo">LPO</button>
+                    <button class="tab-btn" data-tab="wod">WOD</button>
+                </div>
+
+                <div id="recordsList">
+                    <p class="empty-state">Nenhum record ainda. Complete treinos para registrar PRs!</p>
+                </div>
+
+                <h3 class="section-heading" style="margin-top:32px">Histórico de treinos</h3>
+                <div id="fullHistory">
+                    <p class="empty-state">Nenhum treino registrado.</p>
+                </div>
+            </div>
+        </section>
+
+    </main><!-- /screens -->
+
+</div><!-- /app -->
+
+<!-- ══ MODAIS ════════════════════════════════════════════ -->
+
+<!-- Modal: Exercise Picker -->
+<div class="modal-overlay" id="modalExercise" style="display:none">
+    <div class="modal">
+        <div class="modal-header">
+            <h3>Escolher exercício</h3>
+            <button class="modal-close" onclick="App.closeModal('modalExercise')">✕</button>
+        </div>
+        <input type="text" id="exerciseSearch" placeholder="Buscar exercício..." oninput="App.filterExercises(this.value)" class="search-input">
+        <div class="filter-row" id="exerciseDisciplineFilter">
+            <button class="pill active" data-val="all">Todos</button>
+            <button class="pill" data-val="bodybuilding">Musculação</button>
+            <button class="pill" data-val="crossfit">CrossFit</button>
+            <button class="pill" data-val="weightlifting">LPO</button>
+        </div>
+        <div class="modal-scroll" id="exerciseList"></div>
+    </div>
+</div>
+
+<!-- Modal: Create Routine -->
+<div class="modal-overlay" id="modalRoutine" style="display:none">
+    <div class="modal">
+        <div class="modal-header">
+            <h3>Nova rotina</h3>
+            <button class="modal-close" onclick="App.closeModal('modalRoutine')">✕</button>
+        </div>
+        <div class="form-group">
+            <label>Nome da rotina</label>
+            <input type="text" id="routineName" placeholder="Ex: Push Day, Treino A...">
+        </div>
+        <div id="routineExercisePicker">
+            <div class="toolbar">
+                <span class="section-heading" style="margin:0">Exercícios</span>
+                <button class="btn-lime btn-sm" onclick="App.addExerciseToRoutine()">+ Adicionar</button>
+            </div>
+            <div id="routineExerciseList">
+                <p class="empty-state" style="font-size:0.8rem">Adicione exercícios à rotina.</p>
+            </div>
+        </div>
+        <button class="btn-lime btn-full" style="margin-top:16px" onclick="App.saveRoutine()">SALVAR ROTINA</button>
+    </div>
+</div>
+
+<!-- Modal: WOD Movement -->
+<div class="modal-overlay" id="modalWodMovement" style="display:none">
+    <div class="modal">
+        <div class="modal-header">
+            <h3>Adicionar movimento</h3>
+            <button class="modal-close" onclick="App.closeModal('modalWodMovement')">✕</button>
+        </div>
+        <div class="form-group">
+            <label>Movimento</label>
+            <input type="text" id="wodMovName" placeholder="Ex: Burpee, Thruster, Box Jump...">
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label>Reps</label>
+                <input type="number" id="wodMovReps" placeholder="21" inputmode="numeric">
+            </div>
+            <div class="form-group">
+                <label>Peso (kg) opcional</label>
+                <input type="number" id="wodMovWeight" placeholder="43" inputmode="decimal">
+            </div>
+        </div>
+        <button class="btn-lime btn-full" style="margin-top:8px" onclick="App.confirmWodMovement()">ADICIONAR</button>
+    </div>
+</div>
+
+<!-- Modal: Workout Summary -->
+<div class="modal-overlay" id="modalSummary" style="display:none">
+    <div class="modal">
+        <div class="modal-header">
+            <h3>🏆 Treino finalizado!</h3>
+            <button class="modal-close" onclick="App.closeModal('modalSummary')">✕</button>
+        </div>
+        <div id="summaryContent"></div>
+        <button class="btn-lime btn-full" style="margin-top:16px" onclick="App.closeModal('modalSummary')">FECHAR</button>
+    </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- Scripts -->
+<script src="exercises.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

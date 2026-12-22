@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Treinamento personalizado, desenvolvimento de força e Levantamento de Peso Olímpico. Evolua com técnica, orientação profissional e acompanhamento individualizado.">
+    <title>Personal Training & LPO | Michel Brito</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+    <div class="container nav-container">
+
+        <a href="#home" class="logo">
+            <span class="logo-name" id="navLogoName">MICHEL BRITO</span>
+            <span class="logo-role">Personal Trainer &amp; LPO</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home"     class="nav-link">Home</a></li>
+            <li><a href="#sobre"    class="nav-link">Sobre</a></li>
+            <li><a href="#servicos" class="nav-link">Serviços</a></li>
+            <li><a href="#lpo"      class="nav-link">LPO</a></li>
+            <li><a href="#galeria"  class="nav-link">Galeria</a></li>
+            <li><a href="#wodlith"  class="nav-link" style="color:var(--wod-lime,#C6F135)">App</a></li>
+            <li><a href="#contato"  class="nav-link">Contato</a></li>
+        </ul>
+
+        <a href="#" class="btn btn-primary nav-cta" id="navCtaBtn">AGENDAR UMA AULA</a>
+
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+
+    </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════ -->
+<section class="hero" id="home">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-inner container">
+        <div class="hero-layout">
+
+            <!-- Coluna esquerda: texto -->
+            <div class="hero-text">
+                <p class="hero-eyebrow">Personal Training &amp; LPO</p>
+
+                <h1 class="hero-title">
+                    SUPERE SEUS<br>LIMITES.<br>
+                    <span class="hero-title-line2">TREINE COM PROPÓSITO.</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Treinamento personalizado, desenvolvimento de força e Levantamento de Peso Olímpico.
+                    Evolua com técnica, orientação profissional e acompanhamento individualizado.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#" class="btn btn-primary btn-large" id="heroCtaBtn">QUERO COMEÇAR</a>
+                    <a href="#servicos" class="btn btn-secondary btn-large">CONHEÇA AS MODALIDADES</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-num" id="heroStatLpo">LPO</div>
+                        <div class="hero-stat-label">Olímpico</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-num" id="heroStatSac">S&amp;C</div>
+                        <div class="hero-stat-label">Strength &amp; Cond.</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-num" id="heroStatPt">PT</div>
+                        <div class="hero-stat-label">Personal Training</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna direita: foto -->
+            <div class="hero-visual">
+                <div class="hero-photo-frame">
+                    <img src="" alt="Michel Brito — Personal Trainer" id="heroPhoto" loading="eager">
+                    <div class="hero-photo-badge" id="heroBadge">
+                        Personal<br>Trainer &amp;<br>Coach LPO
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="scroll-hint">
+        <div class="scroll-line"></div>
+        <span>scroll</span>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     SOBRE
+══════════════════════════════════════════════════ -->
+<section class="about" id="sobre">
+    <div class="container">
+
+        <div class="about-layout">
+
+            <!-- Foto -->
+            <div class="about-photo-wrap">
+                <img src="" alt="Profissional de Educação Física" id="aboutImage" loading="lazy">
+            </div>
+
+            <!-- Texto -->
+            <div class="about-body">
+                <span class="section-label">Sobre o profissional</span>
+                <h2 class="section-title" style="margin-bottom:24px">
+                    MAIS DO QUE TREINAR.<br>
+                    <span class="text-accent">EVOLUIR COM PROPÓSITO.</span>
+                </h2>
+
+                <p class="about-intro">
+                    Meu trabalho é ajudar pessoas a desenvolverem força, condicionamento físico,
+                    confiança e qualidade de movimento através de um treinamento estruturado e individualizado.
+                </p>
+
+                <div class="about-grid">
+                    <div>
+                        <p class="about-field-label">Formação</p>
+                        <p class="about-field-value" id="aboutDegree">Educação Física — [INSTITUIÇÃO]</p>
+                    </div>
+                    <div>
+                        <p class="about-field-label">Registro Profissional</p>
+                        <p class="about-field-value" id="aboutCref">CREF: [NÚMERO]</p>
+                    </div>
+                    <div>
+                        <p class="about-field-label">Experiência</p>
+                        <p class="about-field-value" id="aboutExperience">[X] anos em treinamento de força e LPO</p>
+                    </div>
+                    <div>
+                        <p class="about-field-label">Especializações</p>
+                        <ul class="about-field-value" id="aboutSpecializations">
+                            <li>Personal Training</li>
+                            <li>Levantamento de Peso Olímpico</li>
+                            <li>Strength &amp; Conditioning</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     SERVIÇOS
+══════════════════════════════════════════════════ -->
+<section class="services" id="servicos">
+    <div class="container">
+
+        <div class="section-header centered">
+            <span class="section-label">O que ofereço</span>
+            <h2 class="section-title">SERVIÇOS E <span class="text-accent">MODALIDADES</span></h2>
+            <p class="section-subtitle">Escolha o formato que melhor se adapta aos seus objetivos</p>
+        </div>
+
+        <div class="services-grid">
+
+            <!-- Personal Training -->
+            <div class="service-card">
+                <div class="service-img-wrap">
+                    <img src="" alt="Personal Training" id="imgPersonalTraining" loading="lazy">
+                </div>
+                <div class="service-body">
+                    <h3 class="service-name">PERSONAL TRAINING</h3>
+                    <p class="service-desc">
+                        Treinamento individualizado, desenvolvido de acordo com seus objetivos,
+                        nível de condicionamento físico e necessidades.
+                    </p>
+                    <ul class="service-list">
+                        <li>Planos de treino personalizados</li>
+                        <li>Desenvolvimento de força</li>
+                        <li>Condicionamento físico</li>
+                        <li>Monitoramento de progresso</li>
+                        <li>Orientação individual</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline service-cta" data-service="Personal Training">TENHO INTERESSE</a>
+                </div>
+            </div>
+
+            <!-- LPO -->
+            <div class="service-card featured">
+                <div class="service-badge">DESTAQUE</div>
+                <div class="service-img-wrap">
+                    <img src="" alt="Levantamento de Peso Olímpico" id="imgLpoTraining" loading="lazy">
+                </div>
+                <div class="service-body">
+                    <h3 class="service-name">LEVANTAMENTO DE PESO OLÍMPICO</h3>
+                    <p class="service-desc">
+                        Aprenda e desenvolva os movimentos do Levantamento de Peso Olímpico com foco
+                        em técnica, força, mobilidade e eficiência.
+                    </p>
+                    <ul class="service-list">
+                        <li>Arranco (Snatch)</li>
+                        <li>Arremesso (Clean &amp; Jerk)</li>
+                        <li>Técnica e coordenação</li>
+                        <li>Mobilidade e estabilidade</li>
+                        <li>Desenvolvimento de força e potência</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary service-cta" data-service="LPO">QUERO APRENDER LPO</a>
+                </div>
+            </div>
+
+            <!-- Strength & Conditioning -->
+            <div class="service-card">
+                <div class="service-img-wrap">
+                    <img src="" alt="Strength & Conditioning" id="imgStrengthConditioning" loading="lazy">
+                </div>
+                <div class="service-body">
+                    <h3 class="service-name">STRENGTH &amp; CONDITIONING</h3>
+                    <p class="service-desc">
+                        Desenvolvimento de força, resistência e capacidade física por meio de
+                        exercícios estruturados e progressivos.
+                    </p>
+                    <ul class="service-list">
+                        <li>Performance física</li>
+                        <li>Força funcional</li>
+                        <li>Condicionamento</li>
+                        <li>Qualidade de movimento</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline service-cta" data-service="Strength & Conditioning">SAIBA MAIS</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     LPO DEDICADA
+══════════════════════════════════════════════════ -->
+<section class="lpo-section" id="lpo">
+    <div class="container">
+
+        <div class="section-header centered">
+            <span class="section-label">Levantamento de Peso Olímpico</span>
+            <h2 class="section-title">FORÇA, TÉCNICA E <span class="text-accent">PRECISÃO.</span></h2>
+            <p class="section-subtitle">
+                O Levantamento de Peso Olímpico vai muito além de levantar cargas. É uma modalidade
+                que combina força, velocidade, mobilidade, coordenação e precisão técnica.
+            </p>
+        </div>
+
+        <div class="lpo-movements">
+
+            <!-- Arranco -->
+            <div class="movement-card">
+                <div class="movement-img">
+                    <img src="" alt="Arranco — Snatch" id="imgSnatch" loading="lazy">
+                </div>
+                <div class="movement-body">
+                    <h3 class="movement-name">ARRANCO <span class="movement-sub">(SNATCH)</span></h3>
+                    <p class="movement-desc">
+                        Movimento explosivo onde a barra é levantada do chão até acima da cabeça em
+                        um único gesto contínuo. Exige mobilidade, velocidade, coordenação e força
+                        explosiva — um dos movimentos mais técnicos do esporte.
+                    </p>
+                    <ul class="movement-list">
+                        <li>Desenvolvimento de potência</li>
+                        <li>Mobilidade de ombros e quadril</li>
+                        <li>Coordenação neuromuscular</li>
+                        <li>Estabilidade de core</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Arremesso -->
+            <div class="movement-card">
+                <div class="movement-img">
+                    <img src="" alt="Arremesso — Clean & Jerk" id="imgCleanJerk" loading="lazy">
+                </div>
+                <div class="movement-body">
+                    <h3 class="movement-name">ARREMESSO <span class="movement-sub">(CLEAN &amp; JERK)</span></h3>
+                    <p class="movement-desc">
+                        Composto por duas fases: clean (barra ao ombro) e jerk (elevação acima da cabeça).
+                        Permite levantar cargas maiores e desenvolve força máxima e potência de membros
+                        inferiores.
+                    </p>
+                    <ul class="movement-list">
+                        <li>Força máxima</li>
+                        <li>Potência de membros inferiores</li>
+                        <li>Timing e coordenação</li>
+                        <li>Estabilidade de core</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="lpo-cta-wrap">
+            <a href="#" class="btn btn-primary btn-large" id="lpoCtaBtn">COMECE SUA JORNADA NO LPO</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     BENEFÍCIOS
+══════════════════════════════════════════════════ -->
+<section class="benefits">
+    <div class="container">
+
+        <div class="section-header centered">
+            <span class="section-label">Por que treinar comigo</span>
+            <h2 class="section-title">POR QUE TREINAR COM <span class="text-accent">ACOMPANHAMENTO PROFISSIONAL?</span></h2>
+        </div>
+
+        <div class="benefits-grid">
+
+            <div class="benefit-card">
+                <div class="benefit-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <div class="benefit-text">
+                    <h3>Treinamento Individualizado</h3>
+                    <p>Programação específica para seus objetivos e capacidades</p>
+                </div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                    </svg>
+                </div>
+                <div class="benefit-text">
+                    <h3>Desenvolvimento Técnico</h3>
+                    <p>Aperfeiçoamento constante da execução dos movimentos</p>
+                </div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 4v6a6 6 0 0012 0V4"/><line x1="2" y1="20" x2="22" y2="20"/>
+                    </svg>
+                </div>
+                <div class="benefit-text">
+                    <h3>Força e Condicionamento</h3>
+                    <p>Progressão estruturada de força e capacidade física</p>
+                </div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+                    </svg>
+                </div>
+                <div class="benefit-text">
+                    <h3>Qualidade de Movimento</h3>
+                    <p>Padrões motores eficientes e seguros</p>
+                </div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 3v18h18"/><path d="M18 17V9l-5 5-3-3-4 4"/>
+                    </svg>
+                </div>
+                <div class="benefit-text">
+                    <h3>Progressão de Performance</h3>
+                    <p>Monitoramento e evolução contínua dos resultados</p>
+                </div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                    </svg>
+                </div>
+                <div class="benefit-text">
+                    <h3>Supervisão Profissional</h3>
+                    <p>Orientação qualificada e segurança durante os treinos</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     GALERIA
+══════════════════════════════════════════════════ -->
+<section class="gallery" id="galeria">
+    <div class="container">
+
+        <div class="section-header centered">
+            <span class="section-label">Fotos e vídeos</span>
+            <h2 class="section-title">GALERIA DE <span class="text-accent">TREINAMENTOS</span></h2>
+            <p class="section-subtitle">Veja como funciona o treinamento na prática</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- injetado pelo script.js a partir do CONFIG.gallery -->
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     DEPOIMENTOS
+══════════════════════════════════════════════════ -->
+<section class="testimonials">
+    <div class="container">
+
+        <div class="section-header centered">
+            <span class="section-label">Alunos</span>
+            <h2 class="section-title">RESULTADOS QUE <span class="text-accent">INSPIRAM</span></h2>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid">
+            <!-- injetado pelo script.js -->
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     CONTATO
+══════════════════════════════════════════════════ -->
+<section class="contact" id="contato">
+    <div class="container">
+
+        <div class="section-header centered">
+            <span class="section-label">Fale comigo</span>
+            <h2 class="section-title">VAMOS COMEÇAR SUA <span class="text-accent">EVOLUÇÃO?</span></h2>
+            <p class="section-subtitle">
+                Entre em contato para conhecer as modalidades, tirar dúvidas e encontrar
+                o melhor formato de treinamento para seus objetivos.
+            </p>
+        </div>
+
+        <div class="contact-layout">
+
+            <!-- Info -->
+            <div class="contact-info">
+                <div class="contact-info-item">
+                    <p class="contact-info-label">WhatsApp</p>
+                    <p class="contact-info-value" id="contactPhone">[XX] XXXXX-XXXX</p>
+                </div>
+                <div class="contact-info-item">
+                    <p class="contact-info-label">Instagram</p>
+                    <p class="contact-info-value" id="contactInstagram">@seuperfil</p>
+                </div>
+                <div class="contact-info-item">
+                    <p class="contact-info-label">E-mail</p>
+                    <p class="contact-info-value" id="contactEmail">contato@exemplo.com</p>
+                </div>
+                <div class="contact-info-item">
+                    <p class="contact-info-label">Local</p>
+                    <p class="contact-info-value" id="contactLocation">[Cidade / Academia]</p>
+                </div>
+                <div class="contact-info-item">
+                    <p class="contact-info-label">Horários</p>
+                    <p class="contact-info-value" id="contactSchedule">Segunda a Sexta: [horários]</p>
+                </div>
+            </div>
+
+            <!-- Formulário -->
+            <div class="contact-form-box">
+                <h3>Mande uma mensagem</h3>
+                <p>Preencha o formulário e entrarei em contato com você em breve.</p>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text"  name="nome"     id="formNome"     placeholder="Seu nome *"            required autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel"   name="telefone" id="formTelefone" placeholder="WhatsApp / Telefone *" required autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" id="formEmail" placeholder="E-mail (opcional)" autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <select name="servico" id="formServico">
+                            <option value="">Qual serviço te interessa?</option>
+                            <option value="Personal Training">Personal Training</option>
+                            <option value="Levantamento de Peso Olímpico">Levantamento de Peso Olímpico (LPO)</option>
+                            <option value="Strength & Conditioning">Strength &amp; Conditioning</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="mensagem" id="formMensagem" placeholder="Mensagem (opcional)" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large btn-full form-submit" id="formSubmitBtn">
+                        ENVIAR MENSAGEM
+                    </button>
+                    <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+                </form>
+
+                <div class="form-divider">
+                    <span>ou</span>
+                    <a href="#" class="btn btn-outline" id="contactWhatsappBtn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        FALAR PELO WHATSAPP
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     WODLITH APP — Hero
+══════════════════════════════════════════════════ -->
+<section class="wodlith-hero" id="wodlith">
+    <div class="container">
+        <div class="wodlith-hero-layout">
+
+            <!-- Texto -->
+            <div class="wodlith-text">
+                <div class="wodlith-eyebrow">
+                    <span class="wodlith-eyebrow-dot"></span>
+                    Aplicativo de Treino
+                </div>
+                <h2 class="wodlith-title">
+                    WOD<span class="wodlith-title-lime">LITH</span>
+                </h2>
+                <p class="wodlith-tagline">TRAIN HARD. TRACK EVERYTHING.</p>
+                <p class="wodlith-desc">
+                    Um app premium que unifica Musculação, CrossFit/Funcional e Levantamento de Peso
+                    Olímpico em um único produto. Registre seus treinos, acompanhe seu progresso e
+                    bata seus recordes pessoais — tudo na palma da mão.
+                </p>
+
+                <div class="wodlith-cta-row">
+                    <a href="#wodlith-app-cta" class="btn btn-lime btn-large">QUERO O APP</a>
+                    <a href="#wodlith-features" class="btn btn-dark btn-large">VER FUNCIONALIDADES</a>
+                </div>
+
+                <div class="wodlith-discipline-pills">
+                    <span class="discipline-pill pill-bb">🏋 Musculação</span>
+                    <span class="discipline-pill pill-cf">🔥 CrossFit</span>
+                    <span class="discipline-pill pill-lpo">🏅 LPO</span>
+                </div>
+            </div>
+
+            <!-- Mockup do celular -->
+            <div class="wodlith-phone-wrap">
+                <div class="phone-glow"></div>
+                <div class="wodlith-phone">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="phone-header">
+                            <span class="phone-logo">WODLITH</span>
+                            <div class="phone-avatar"></div>
+                        </div>
+                        <p class="phone-greeting">Bom treino,</p>
+                        <p class="phone-name">Michel Brito 👊</p>
+                        <div class="phone-stat-row">
+                            <div class="phone-stat">
+                                <span class="phone-stat-num">12</span>
+                                <span class="phone-stat-lbl">Treinos</span>
+                            </div>
+                            <div class="phone-stat">
+                                <span class="phone-stat-num">7</span>
+                                <span class="phone-stat-lbl">Streak</span>
+                            </div>
+                            <div class="phone-stat">
+                                <span class="phone-stat-num">3</span>
+                                <span class="phone-stat-lbl">PRs</span>
+                            </div>
+                        </div>
+                        <p class="phone-section-title">Treinos recentes</p>
+                        <div class="phone-workout-card">
+                            <div class="phone-wcard-icon" style="background:rgba(198,241,53,0.1)">🏋</div>
+                            <div class="phone-wcard-info">
+                                <div class="phone-wcard-name">Supino + Remada</div>
+                                <div class="phone-wcard-meta">48 min · 4 ex.</div>
+                            </div>
+                            <span class="phone-wcard-badge">PR</span>
+                        </div>
+                        <div class="phone-workout-card">
+                            <div class="phone-wcard-icon" style="background:rgba(249,115,22,0.1)">🔥</div>
+                            <div class="phone-wcard-info">
+                                <div class="phone-wcard-name">AMRAP 20 min</div>
+                                <div class="phone-wcard-meta">20 min · RX</div>
+                            </div>
+                            <span class="phone-wcard-badge" style="color:var(--wod-orange);background:rgba(249,115,22,0.1)">RX</span>
+                        </div>
+                        <div class="phone-workout-card">
+                            <div class="phone-wcard-icon" style="background:rgba(167,139,250,0.1)">🏅</div>
+                            <div class="phone-wcard-info">
+                                <div class="phone-wcard-name">Arranco · LPO</div>
+                                <div class="phone-wcard-meta">62 kg · 8 tent.</div>
+                            </div>
+                            <span class="phone-wcard-badge" style="color:var(--wod-violet);background:rgba(167,139,250,0.1)">PR</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Stats strip -->
+<div class="wodlith-stats">
+    <div class="container">
+        <div class="wodlith-stats-grid">
+            <div class="wodlith-stat-item">
+                <span class="wodlith-stat-num">150+</span>
+                <span class="wodlith-stat-label">Exercícios cadastrados</span>
+            </div>
+            <div class="wodlith-stat-item">
+                <span class="wodlith-stat-num">3</span>
+                <span class="wodlith-stat-label">Disciplinas integradas</span>
+            </div>
+            <div class="wodlith-stat-item">
+                <span class="wodlith-stat-num">∞</span>
+                <span class="wodlith-stat-label">Treinos e registros</span>
+            </div>
+            <div class="wodlith-stat-item">
+                <span class="wodlith-stat-num">100%</span>
+                <span class="wodlith-stat-label">Offline funcional</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     WODLITH APP — Funcionalidades por disciplina
+══════════════════════════════════════════════════ -->
+<section class="wodlith-disciplines" id="wodlith-features">
+    <div class="container">
+
+        <!-- Tabs -->
+        <div class="wod-tabs" role="tablist">
+            <button class="wod-tab wod-tab-bb active" data-tab="bb" role="tab">🏋 Musculação</button>
+            <button class="wod-tab wod-tab-cf"        data-tab="cf" role="tab">🔥 CrossFit / WOD</button>
+            <button class="wod-tab wod-tab-lpo"       data-tab="lpo" role="tab">🏅 LPO</button>
+        </div>
+
+        <!-- ── MUSCULAÇÃO ── -->
+        <div class="wod-panel active" id="panel-bb">
+            <div class="wod-features-grid">
+                <div class="wod-feature-card">
+                    <div class="wod-feature-icon icon-lime">🗂</div>
+                    <h3 class="wod-feature-title">Rotinas ilimitadas</h3>
+                    <p class="wod-feature-desc">Crie e organize quantas rotinas quiser com reordenação por drag-and-drop e duplicação com um toque.</p>
+                </div>
+                <div class="wod-feature-card">
+                    <div class="wod-feature-icon icon-lime">⚡</div>
+                    <h3 class="wod-feature-title">Sessão ao vivo</h3>
+                    <p class="wod-feature-desc">Tela otimizada para a academia: inputs grandes, comparação com treino anterior e timer de descanso com vibração.</p>
+                    <div class="wod-badges">
+                        <span class="wod-badge badge-lime">Normal</span>
+                        <span class="wod-badge badge-yellow">Warmup</span>
+                        <span class="wod-badge badge-orange">Drop Set</span>
+                        <span class="wod-badge badge-red">Falha</span>
+                    </div>
+                </div>
+                <div class="wod-feature-card">
+                    <div class="wod-feature-icon icon-lime">🏆</div>
+                    <h3 class="wod-feature-title">Detecção de PRs</h3>
+                    <p class="wod-feature-desc">Detecta automaticamente recordes de peso máximo, repetições máximas e 1RM estimado ao finalizar o treino.</p>
+                </div>
+                <div class="wod-feature-card">
+                    <div class="wod-feature-icon icon-lime">📊</div>
+                    <h3 class="wod-feature-title">Cálculo de 1RM</h3>
+                    <p class="wod-feature-desc">Fórmulas de Epley e Brzycki calculam seu 1RM estimado a cada sessão. Histórico por exercício com gráfico de evolução.</p>
+                </div>
+                <div class="wod-feature-card">
+                    <div class="wod-feature-icon icon-lime">📚</div>
+                    <h3 class="wod-feature-title">Biblioteca de exercícios</h3>
+                    <p class="wod-feature-desc">Mais de 150 exercícios com grupo muscular, equipamento, instruções e dificuldade. Pesquisa full-text e filtros avançados.</p>
+                </div>
+                <div class="wod-feature-card">
+                    <div class="wod-feature-icon icon-lime">📱</div>
+                    <h3 class="wod-feature-title">Sobrevive ao crash</h3>
+                    <p class="wod-feature-desc">A sessão ativa é persistida localmente. Se o app fechar, você retoma de onde parou ao reabrir — sem perder nenhum set.</p>
+                </div>
+            </div>
+
+            <!-- Tela simulada da sessão -->
+            <div class="wod-panel-layout">
+                <div>
+                    <span class="section-label" style="color:var(--wod-lime)">Sessão ao vivo</span>
+                    <h3 class="section-title" style="margin-bottom:16px; font-size:1.5rem">SUPINO RETO — <span style="color:var(--wod-lime)">SÉRIE 3/4</span></h3>
+                    <p style="font-size:0.875rem; color:var(--text-secondary); line-height:1.7; margin-bottom:24px">
+                        Registre cada série em tempo real. Veja o que fez no treino anterior, marque quando completar e finalize com um resumo completo de volume e PRs.
+                    </p>
+                    <div class="wod-badges" style="margin-bottom:0">
+                        <span class="wod-badge badge-lime">Volume calculado</span>
+                        <span class="wod-badge badge-green">PR detectado</span>
+                        <span class="wod-badge badge-yellow">Timer descanso</span>
+                    </div>
+                </div>
+                <div class="wod-panel-screen">
+                    <div class="wod-screen-topbar">
+                        <span class="wod-screen-title">Supino Reto</span>
+                        <span class="wod-screen-badge badge-lime">BB</span>
+                    </div>
+                    <div style="font-size:0.5625rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.1em;display:grid;grid-template-columns:32px 1fr 80px 80px 48px;gap:8px;margin-bottom:4px;padding:0 0 4px;border-bottom:1px solid var(--wod-border)">
+                        <span>#</span><span>Anterior</span><span style="text-align:center">Kg</span><span style="text-align:center">Reps</span><span></span>
+                    </div>
+                    <div class="wod-set-row">
+                        <div class="wod-set-num done">1</div>
+                        <div class="wod-set-prev"><strong>80kg × 8</strong></div>
+                        <div class="wod-set-input">80</div>
+                        <div class="wod-set-input">8</div>
+                        <div class="wod-set-check done">✓</div>
+                    </div>
+                    <div class="wod-set-row">
+                        <div class="wod-set-num done">2</div>
+                        <div class="wod-set-prev"><strong>80kg × 7</strong></div>
+                        <div class="wod-set-input">80</div>
+                        <div class="wod-set-input">8</div>
+                        <div class="wod-set-check done">✓</div>
+                    </div>
+                    <div class="wod-set-row">
+                        <div class="wod-set-num pr">3</div>
+                        <div class="wod-set-prev"><strong>80kg × 6</strong> <span style="color:var(--wod-lime);font-size:0.5rem"> PR!</span></div>
+                        <div class="wod-set-input active">82.5</div>
+                        <div class="wod-set-input active">8</div>
+                        <div class="wod-set-check empty"></div>
+                    </div>
+                    <div class="wod-set-row">
+                        <div class="wod-set-num">4</div>
+                        <div class="wod-set-prev">—</div>
+                        <div class="wod-set-input" style="color:var(--text-secondary)">—</div>
+                        <div class="wod-set-input" style="color:var(--text-secondary)">—</div>
+                        <div class="wod-set-check empty"></div>
+                    </div>
+                    <div style="margin-top:16px;padding:12px;background:var(--wod-lime-bg);border-radius:10px;display:flex;justify-content:space-between;align-items:center">
+                        <span style="font-size:0.6875rem;color:var(--wod-lime);font-weight:700;text-transform:uppercase;letter-spacing:0.1em">Descanso</span>
+                        <span style="font-family:'JetBrains Mono',monospace;font-size:1.25rem;font-weight:900;color:var(--wod-lime)">01:42</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── CROSSFIT / WOD ── -->
+        <div class="wod-panel" id="panel-cf">
+            <div class="wod-features-grid">
+                <div class="wod-feature-card cf-card">
+                    <div class="wod-feature-icon icon-orange">⏱</div>
+                    <h3 class="wod-feature-title">8 formatos de WOD</h3>
+                    <p class="wod-feature-desc">AMRAP, EMOM, For Time, Tabata, Chipper, Ladder, Death By e Intervalos Personalizados.</p>
+                    <div class="wod-badges">
+                        <span class="wod-badge badge-orange">AMRAP</span>
+                        <span class="wod-badge badge-orange">EMOM</span>
+                        <span class="wod-badge badge-orange">For Time</span>
+                        <span class="wod-badge badge-orange">Tabata</span>
+                    </div>
+                </div>
+                <div class="wod-feature-card cf-card">
+                    <div class="wod-feature-icon icon-orange">🔥</div>
+                    <h3 class="wod-feature-title">Timer ao vivo</h3>
+                    <p class="wod-feature-desc">Timer preciso com suporte a background (AppState + timestamp math). Pausa, retoma e finaliza sem perder tempo.</p>
+                </div>
+                <div class="wod-feature-card cf-card">
+                    <div class="wod-feature-icon icon-orange">📋</div>
+                    <h3 class="wod-feature-title">Builder de WOD</h3>
+                    <p class="wod-feature-desc">Monte qualquer WOD com os movimentos que quiser, defina reps, cargas e tempo. Salve como template para reusar.</p>
+                </div>
+                <div class="wod-feature-card cf-card">
+                    <div class="wod-feature-icon icon-orange">🎯</div>
+                    <h3 class="wod-feature-title">Níveis RX / Scaled</h3>
+                    <p class="wod-feature-desc">Registre o resultado como RX, Scaled ou Iniciante. Comparações de performance respeitam o nível de cada sessão.</p>
+                </div>
+                <div class="wod-feature-card cf-card">
+                    <div class="wod-feature-icon icon-orange">📈</div>
+                    <h3 class="wod-feature-title">Histórico de WODs</h3>
+                    <p class="wod-feature-desc">Todos os resultados salvos com score (rounds + reps no AMRAP, tempo no For Time), notas e nível.</p>
+                </div>
+                <div class="wod-feature-card cf-card">
+                    <div class="wod-feature-icon icon-orange">🏆</div>
+                    <h3 class="wod-feature-title">PR de WOD</h3>
+                    <p class="wod-feature-desc">Detecta automaticamente o melhor tempo (For Time) e maior pontuação (AMRAP) por WOD. Histórico de evolução.</p>
+                </div>
+            </div>
+
+            <!-- Timer simulado -->
+            <div class="wod-panel-layout">
+                <div>
+                    <span class="section-label" style="color:var(--wod-orange)">Execução de WOD</span>
+                    <h3 class="section-title" style="margin-bottom:16px; font-size:1.5rem">AMRAP 20 — <span style="color:var(--wod-orange)">AO VIVO</span></h3>
+                    <p style="font-size:0.875rem; color:var(--text-secondary); line-height:1.7; margin-bottom:24px">
+                        Timer preciso que não perde ritmo mesmo com o app em background. Checklist de movimentos, controle de rounds e registro do resultado ao finalizar.
+                    </p>
+                    <div class="wod-badges" style="margin-bottom:0">
+                        <span class="wod-badge badge-orange">AMRAP</span>
+                        <span class="wod-badge badge-orange">EMOM</span>
+                        <span class="wod-badge badge-orange">For Time</span>
+                        <span class="wod-badge badge-yellow">Tabata</span>
+                    </div>
+                </div>
+                <div class="wod-panel-screen">
+                    <div class="wod-screen-topbar">
+                        <span class="wod-screen-title">AMRAP 20</span>
+                        <span class="wod-screen-badge badge-orange">CF</span>
+                    </div>
+                    <div class="wod-timer-display">
+                        <span class="wod-timer-num" style="color:var(--wod-orange)">14:33</span>
+                        <span class="wod-timer-label">Tempo restante</span>
+                    </div>
+                    <div style="margin-bottom:12px">
+                        <div style="font-size:0.5625rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:8px">Movimentos</div>
+                        <div style="display:flex;flex-direction:column;gap:6px">
+                            <div style="display:flex;align-items:center;gap:10px;padding:8px 10px;background:rgba(52,211,153,0.08);border-radius:8px;border:1px solid rgba(52,211,153,0.2)">
+                                <span style="color:var(--wod-success);font-size:0.875rem">✓</span>
+                                <span style="font-size:0.8125rem;color:var(--text-primary)">15× Burpees</span>
+                            </div>
+                            <div style="display:flex;align-items:center;gap:10px;padding:8px 10px;background:rgba(249,115,22,0.08);border-radius:8px;border:1px solid rgba(249,115,22,0.3)">
+                                <div style="width:16px;height:16px;border-radius:4px;border:2px solid var(--wod-orange)"></div>
+                                <span style="font-size:0.8125rem;color:var(--text-primary);font-weight:700">10× Clean 60kg</span>
+                            </div>
+                            <div style="display:flex;align-items:center;gap:10px;padding:8px 10px;background:var(--wod-elevated);border-radius:8px">
+                                <div style="width:16px;height:16px;border-radius:4px;border:2px solid var(--wod-border)"></div>
+                                <span style="font-size:0.8125rem;color:var(--text-secondary)">5× Bar Muscle-up</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;padding:10px 14px;background:var(--wod-elevated);border-radius:10px">
+                        <span style="font-size:0.6875rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.08em">Rounds completos</span>
+                        <span style="font-family:'JetBrains Mono',monospace;font-size:1.25rem;font-weight:900;color:var(--wod-orange)">4+1</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── LPO ── -->
+        <div class="wod-panel" id="panel-lpo">
+            <div class="wod-features-grid">
+                <div class="wod-feature-card lpo-card">
+                    <div class="wod-feature-icon icon-violet">🏅</div>
+                    <h3 class="wod-feature-title">Log de tentativas</h3>
+                    <p class="wod-feature-desc">Registre cada tentativa com peso, sucesso/falha, RPE e notas. Histórico completo por movimento.</p>
+                    <div class="wod-badges">
+                        <span class="wod-badge badge-green">Sucesso</span>
+                        <span class="wod-badge badge-red">Falha</span>
+                        <span class="wod-badge badge-violet">RPE</span>
+                    </div>
+                </div>
+                <div class="wod-feature-card lpo-card">
+                    <div class="wod-feature-icon icon-violet">🧮</div>
+                    <h3 class="wod-feature-title">Calculadora %</h3>
+                    <p class="wod-feature-desc">Informe seu 1RM e veja automaticamente os alvos em 60%, 70%, 80% e 90% para cada levantamento.</p>
+                </div>
+                <div class="wod-feature-card lpo-card">
+                    <div class="wod-feature-icon icon-violet">📉</div>
+                    <h3 class="wod-feature-title">Records por movimento</h3>
+                    <p class="wod-feature-desc">PR individual para Arranco, Clean, Jerk e Clean & Jerk. Gráfico de progressão de carga ao longo do tempo.</p>
+                </div>
+                <div class="wod-feature-card lpo-card">
+                    <div class="wod-feature-icon icon-violet">⚙️</div>
+                    <h3 class="wod-feature-title">Variações completas</h3>
+                    <p class="wod-feature-desc">Suporta Snatch, Power Snatch, Hang Snatch, Clean, Power Clean, Hang Clean, Jerk, Split Jerk e C&J completo.</p>
+                </div>
+                <div class="wod-feature-card lpo-card">
+                    <div class="wod-feature-icon icon-violet">📋</div>
+                    <h3 class="wod-feature-title">Sessão com foco</h3>
+                    <p class="wod-feature-desc">Defina o foco da sessão (técnica, volume, competição) e adicione notas gerais. Tudo registrado no histórico.</p>
+                </div>
+                <div class="wod-feature-card lpo-card">
+                    <div class="wod-feature-icon icon-violet">🏆</div>
+                    <h3 class="wod-feature-title">Detecção de PR automática</h3>
+                    <p class="wod-feature-desc">A cada tentativa bem-sucedida acima do seu recorde, o app registra o novo PR com data e contexto da sessão.</p>
+                </div>
+            </div>
+
+            <!-- Tela LPO simulada -->
+            <div class="wod-panel-layout">
+                <div>
+                    <span class="section-label" style="color:var(--wod-violet)">Sessão LPO</span>
+                    <h3 class="section-title" style="margin-bottom:16px; font-size:1.5rem">ARRANCO — <span style="color:var(--wod-violet)">8 TENTATIVAS</span></h3>
+                    <p style="font-size:0.875rem; color:var(--text-secondary); line-height:1.7; margin-bottom:24px">
+                        Registre tentativas, marque sucesso ou falha, acompanhe seu melhor levantamento e use a calculadora de percentuais para planejar a sessão.
+                    </p>
+                    <div class="wod-badges" style="margin-bottom:0">
+                        <span class="wod-badge badge-green">Sucesso ✓</span>
+                        <span class="wod-badge badge-red">Falha ✗</span>
+                        <span class="wod-badge badge-violet">1RM → %</span>
+                        <span class="wod-badge badge-violet">PR auto</span>
+                    </div>
+                </div>
+                <div class="wod-panel-screen">
+                    <div class="wod-screen-topbar">
+                        <span class="wod-screen-title">Arranco</span>
+                        <span class="wod-screen-badge badge-violet">LPO</span>
+                    </div>
+                    <div style="font-size:0.5625rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.1em;display:grid;grid-template-columns:36px 1fr 72px 48px 32px;gap:8px;margin-bottom:4px;padding:0 0 4px;border-bottom:1px solid var(--wod-border)">
+                        <span>#</span><span>Movimento</span><span style="text-align:center">Kg</span><span style="text-align:center">Status</span><span>RPE</span>
+                    </div>
+                    <div class="wod-lpo-attempt">
+                        <div class="wod-attempt-num">1</div>
+                        <div class="wod-attempt-name"><strong>Arranco</strong>50kg</div>
+                        <div class="wod-attempt-weight">50<span>kg</span></div>
+                        <div class="wod-attempt-status status-ok">✓</div>
+                        <div class="wod-attempt-status status-rpe">RPE<br>6</div>
+                    </div>
+                    <div class="wod-lpo-attempt">
+                        <div class="wod-attempt-num">2</div>
+                        <div class="wod-attempt-name"><strong>Arranco</strong>56kg</div>
+                        <div class="wod-attempt-weight">56<span>kg</span></div>
+                        <div class="wod-attempt-status status-ok">✓</div>
+                        <div class="wod-attempt-status status-rpe">RPE<br>7</div>
+                    </div>
+                    <div class="wod-lpo-attempt">
+                        <div class="wod-attempt-num">3</div>
+                        <div class="wod-attempt-name"><strong>Arranco</strong>60kg</div>
+                        <div class="wod-attempt-weight">60<span>kg</span></div>
+                        <div class="wod-attempt-status status-fail">✗</div>
+                        <div class="wod-attempt-status status-rpe">RPE<br>9</div>
+                    </div>
+                    <div class="wod-lpo-attempt">
+                        <div class="wod-attempt-num">4</div>
+                        <div class="wod-attempt-name"><strong>Arranco</strong><span style="color:var(--wod-violet);font-size:0.625rem"> PR!</span></div>
+                        <div class="wod-attempt-weight" style="color:var(--wod-violet)">62<span>kg</span></div>
+                        <div class="wod-attempt-status status-ok">✓</div>
+                        <div class="wod-attempt-status status-rpe">RPE<br>10</div>
+                    </div>
+                    <!-- Calculadora % -->
+                    <div class="wod-pct-calc">
+                        <div class="wod-pct-title">Calculadora — 1RM: 62kg</div>
+                        <div class="wod-pct-row">
+                            <div class="wod-pct-item">
+                                <span class="wod-pct-label">60%</span>
+                                <span class="wod-pct-value">37.2</span>
+                            </div>
+                            <div class="wod-pct-item">
+                                <span class="wod-pct-label">70%</span>
+                                <span class="wod-pct-value">43.4</span>
+                            </div>
+                            <div class="wod-pct-item">
+                                <span class="wod-pct-label">80%</span>
+                                <span class="wod-pct-value">49.6</span>
+                            </div>
+                            <div class="wod-pct-item">
+                                <span class="wod-pct-label">90%</span>
+                                <span class="wod-pct-value">55.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     WODLITH APP — CTA Download
+══════════════════════════════════════════════════ -->
+<section class="wodlith-app-cta" id="wodlith-app-cta">
+    <div class="container">
+        <h2>TREINE. REGISTRE. <span style="color:var(--wod-lime)">EVOLUA.</span></h2>
+        <p>O WODLITH web app está pronto para você começar agora! Acesse pelo navegador e acompanhe seus treinos de Musculação, CrossFit e LPO em tempo real.</p>
+        <div class="app-store-buttons">
+            <a href="/treino/" class="app-store-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M4 10h16"/></svg>
+                <div>
+                    <span class="app-store-sub">Acesse agora no</span>
+                    Navegador
+                </div>
+            </a>
+            <a href="#contato" class="app-store-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <div>
+                    <span class="app-store-sub">Entre em contato</span>
+                    WhatsApp
+                </div>
+            </a>
+            <a href="#contato" class="app-store-btn" style="border-color:rgba(198,241,53,0.3);color:var(--wod-lime)">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <div>
+                    <span class="app-store-sub">Dúvidas?</span>
+                    Enviar Email
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- Marca -->
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="logo-name" id="footerLogoName">MICHEL BRITO</span>
+                    <span class="logo-role">Personal Trainer &amp; LPO</span>
+                </div>
+                <p class="footer-desc" id="footerDescription">
+                    Treinamento personalizado e Levantamento de Peso Olímpico com foco em
+                    técnica, força e desenvolvimento atlético.
+                </p>
+            </div>
+
+            <!-- Navegação -->
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#lpo">LPO</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+            <!-- Contato -->
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <ul>
+                    <li><a href="#" id="footerWhatsapp">WhatsApp</a></li>
+                    <li><a href="#" target="_blank" rel="noopener" id="footerInstagram">Instagram</a></li>
+                    <li><a href="#" id="footerEmail">E-mail</a></li>
+                </ul>
+            </div>
+
+            <!-- Info -->
+            <div class="footer-col">
+                <h4>Informações</h4>
+                <p id="footerCref">CREF: [NÚMERO]</p>
+                <p id="footerLocation">[Cidade / Estado]</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> <span id="footerBrandName">Michel Brito</span>. Todos os direitos reservados.</p>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- Botão flutuante WhatsApp -->
+<a href="#" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+</a>
+
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

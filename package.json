@@ -1,0 +1,20 @@
+{
+  "name": "lpo-performance",
+  "version": "1.0.0",
+  "description": "Site LPO Performance — Personal Training & Levantamento de Peso Olímpico",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.13"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
